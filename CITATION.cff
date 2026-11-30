@@ -13,6 +13,13 @@ authors:
     orcid: "https://orcid.org/0000-0003-4381-4242"
 version: 1.0.0
 date-released: 2026-11-19
+doi: "10.5281/zenodo.24536659"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24536659"
+    description: "Zenodo archive of BronchoTools"
+  - type: url
+    value: "https://zenodo.org/records/24536659"
 license: BSD-3-Clause
 repository-code: "https://github.com/SNRLab/SlicerBronchoTools"
 url: "https://github.com/SNRLab/SlicerBronchoTools/wiki"

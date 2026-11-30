@@ -1,5 +1,7 @@
 # BronchoTools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24536659.svg)](https://doi.org/10.5281/zenodo.24536659)
+
 3D Slicer extension containing tools for image-guided bronchoscopy.
 
 **Documentation and tutorials: see the [BronchoTools wiki](https://github.com/SNRLab/SlicerBronchoTools/wiki).**
